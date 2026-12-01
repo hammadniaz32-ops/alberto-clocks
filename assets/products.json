@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Aurelius Automatic",
+    "brand": "ALBERTO",
+    "category": "Luxury",
+    "price": 189000,
+    "type": "Automatic",
+    "desc": "A refined automatic timepiece with a brushed steel case, sapphire-style crystal and exhibition-inspired dial.",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=85",
+    "tag": "BESTSELLER"
+  },
+  {
+    "id": 2,
+    "name": "Heritage Chronograph",
+    "brand": "ALBERTO",
+    "category": "Vintage",
+    "price": 124500,
+    "type": "Chronograph",
+    "desc": "A vintage-inspired chronograph with warm detailing and a timeless leather strap.",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85",
+    "tag": "HERITAGE"
+  },
+  {
+    "id": 3,
+    "name": "Pulse One Smart",
+    "brand": "ALBERTO",
+    "category": "Smart Watches",
+    "price": 78500,
+    "type": "Smart",
+    "desc": "A modern connected watch concept with activity tracking, notifications and a crisp digital display.",
+    "image": "https://images.unsplash.com/photo-1544117519-31a4b719223d?auto=format&fit=crop&w=900&q=85",
+    "tag": "CONNECTED"
+  },
+  {
+    "id": 4,
+    "name": "Celeste Moonphase",
+    "brand": "ALBERTO",
+    "category": "Luxury",
+    "price": 215000,
+    "type": "Moonphase",
+    "desc": "Elegant proportions and a moonphase-inspired dial for formal occasions and everyday wear.",
+    "image": "https://images.unsplash.com/photo-1509941943102-10c232535736?auto=format&fit=crop&w=900&q=85",
+    "tag": "LIMITED"
+  },
+  {
+    "id": 5,
+    "name": "Fieldcraft  field watch",
+    "brand": "ALBERTO",
+    "category": "Vintage",
+    "price": 96500,
+    "type": "Quartz",
+    "desc": "A durable field-style watch with high-contrast markers and a comfortable everyday strap.",
+    "image": "https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&w=900&q=85",
+    "tag": "CLASSIC"
+  },
+  {
+    "id": 6,
+    "name": "Meridian Desk Clock",
+    "brand": "ALBERTO",
+    "category": "Clocks",
+    "price": 42500,
+    "type": "Desk clock",
+    "desc": "A sculptural desk clock designed to bring understated character to a workspace.",
+    "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=900&q=85",
+    "tag": "HOME"
+  },
+  {
+    "id": 7,
+    "name": "Oceanic Diver",
+    "brand": "ALBERTO",
+    "category": "Luxury",
+    "price": 169000,
+    "type": "Dive style",
+    "desc": "A confident sport-luxury design with a rotating-bezel look and luminous-style markers.",
+    "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85",
+    "tag": "SPORT"
+  },
+  {
+    "id": 8,
+    "name": "Minimalist 02",
+    "brand": "ALBERTO",
+    "category": "Vintage",
+    "price": 69500,
+    "type": "Quartz",
+    "desc": "A clean, pared-back dial and slim profile make this an effortless daily companion.",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85",
+    "tag": "ESSENTIAL"
+  }
+]
